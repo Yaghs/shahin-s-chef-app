@@ -8,27 +8,46 @@ body {
     background-color: #FAFAF8;
 }
 
-header {
+.navbar {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     gap: 11px;
     height: 80px;
-    background-color: white;
+    background-color: #ffdb89;
     box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.06);
 }
 
-header > img {
+.navbar > img {
     width: 50px;
 }
 
-header > h1 {
+.navbar > h1 {
     font-weight: 400;
 }
 
 main {
     padding: 30px 30px 10px;
 }
+
+.navButton:hover{
+    background-color:#bf9940
+}
+
+.AnchorContainer{
+    display:flex;
+    gap: 0;
+    margin-left:auto;
+}
+
+.navButton{
+    text-decoration: none;
+    border:none;
+    background-color: #ffdb89;
+    color: black;
+    padding: 31px 31px;
+}
+
 
 .add-ingredient-form {
     display: flex;
